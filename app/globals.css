@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Updated to more electric, vibrant purple tones with higher saturation */
+:root {
+  --background: oklch(0.98 0.01 280);
+  --foreground: oklch(0.15 0.02 280);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.02 280);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.02 280);
+  --primary: oklch(0.55 0.25 280);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.82 0.18 40);
+  --secondary-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.96 0.01 280);
+  --muted-foreground: oklch(0.5 0.03 280);
+  --accent: oklch(0.72 0.24 320);
+  --accent-foreground: oklch(0.99 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.9 0.02 280);
+  --input: oklch(0.9 0.02 280);
+  --ring: oklch(0.55 0.25 280);
+  --chart-1: oklch(0.6 0.25 280);
+  --chart-2: oklch(0.82 0.18 40);
+  --chart-3: oklch(0.72 0.24 320);
+  --chart-4: oklch(0.65 0.22 200);
+  --chart-5: oklch(0.75 0.2 140);
+  --radius: 1rem;
+
+  /* Electric purple sidebar with more vibrant colors */
+  --sidebar: oklch(0.25 0.05 280);
+  --sidebar-foreground: oklch(0.95 0.02 280);
+  --sidebar-primary: oklch(0.82 0.18 40);
+  --sidebar-primary-foreground: oklch(0.1 0 0);
+  --sidebar-accent: oklch(0.35 0.08 280);
+  --sidebar-accent-foreground: oklch(0.98 0.02 280);
+  --sidebar-border: oklch(0.3 0.06 280);
+  --sidebar-ring: oklch(0.55 0.25 280);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.2 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.2 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.6 0.18 280);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.75 0.12 25);
+  --secondary-foreground: oklch(0.99 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.65 0.18 350);
+  --accent-foreground: oklch(0.99 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.6 0.18 280);
+  --chart-1: oklch(0.6 0.18 280);
+  --chart-2: oklch(0.75 0.12 25);
+  --chart-3: oklch(0.65 0.18 350);
+  --chart-4: oklch(0.6 0.15 200);
+  --chart-5: oklch(0.7 0.14 140);
+
+  /* Dark mode sidebar with the same dark purple tone */
+  --sidebar: oklch(0.35 0.02 270);
+  --sidebar-foreground: oklch(0.99 0 0);
+  --sidebar-primary: oklch(0.75 0.12 25);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.4 0.02 270);
+  --sidebar-accent-foreground: oklch(0.99 0 0);
+  --sidebar-border: oklch(0.3 0.02 270);
+  --sidebar-ring: oklch(0.75 0.12 25);
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+
+  /* More vibrant, electric color tokens */
+  --color-background: oklch(0.98 0.01 280);
+  --color-foreground: oklch(0.15 0.02 280);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.15 0.02 280);
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: oklch(0.15 0.02 280);
+  --color-primary: oklch(0.55 0.25 280);
+  --color-primary-foreground: oklch(0.99 0 0);
+  --color-secondary: oklch(0.82 0.18 40);
+  --color-secondary-foreground: oklch(0.1 0 0);
+  --color-muted: oklch(0.96 0.01 280);
+  --color-muted-foreground: oklch(0.5 0.03 280);
+  --color-accent: oklch(0.72 0.24 320);
+  --color-accent-foreground: oklch(0.99 0 0);
+  --color-destructive: oklch(0.577 0.245 27.325);
+  --color-destructive-foreground: oklch(0.99 0 0);
+  --color-border: oklch(0.9 0.02 280);
+  --color-input: oklch(0.9 0.02 280);
+  --color-ring: oklch(0.55 0.25 280);
+  --color-chart-1: oklch(0.6 0.25 280);
+  --color-chart-2: oklch(0.82 0.18 40);
+  --color-chart-3: oklch(0.72 0.24 320);
+  --color-chart-4: oklch(0.65 0.22 200);
+  --color-chart-5: oklch(0.75 0.2 140);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+
+  /* Vibrant sidebar colors */
+  --color-sidebar: oklch(0.25 0.05 280);
+  --color-sidebar-foreground: oklch(0.95 0.02 280);
+  --color-sidebar-primary: oklch(0.82 0.18 40);
+  --color-sidebar-primary-foreground: oklch(0.1 0 0);
+  --color-sidebar-accent: oklch(0.35 0.08 280);
+  --color-sidebar-accent-foreground: oklch(0.98 0.02 280);
+  --color-sidebar-border: oklch(0.3 0.06 280);
+  --color-sidebar-ring: oklch(0.55 0.25 280);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
